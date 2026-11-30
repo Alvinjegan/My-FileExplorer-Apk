@@ -1,0 +1,243 @@
+<resources>
+    <string name="app_name">MyFile Explorer</string>
+
+    <!-- Navigation destinations -->
+    <string name="nav_home">Home</string>
+    <string name="nav_browse">Browse</string>
+    <string name="nav_clean">Clean</string>
+    <string name="nav_tools">Tools</string>
+
+    <!-- Home dashboard -->
+    <string name="home_subtitle">Offline-first personal file manager</string>
+    <string name="storage_overview_title">Internal Storage</string>
+    <string name="storage_used_of_total">%1$s used of %2$s</string>
+    <string name="storage_free_remaining">%1$s free</string>
+    <string name="storage_percent_used">%1$d%% used</string>
+    <string name="architecture_status_title">Phase 3: Local Storage Engine Active</string>
+    <string name="architecture_status_body">Browse internal storage, Downloads, MediaStore categories, and authorized SAF folders with sorting, search, list/grid views, favorites, and recents.</string>
+    <string name="quick_access_title">Workspace Modules</string>
+
+    <!-- Module labels -->
+    <string name="module_favorites">Favorites</string>
+    <string name="module_recent">Recent Files</string>
+    <string name="module_network">Network Storage</string>
+    <string name="module_encryption">Encryption</string>
+    <string name="module_settings">Settings</string>
+    <string name="module_recycle_bin">Recycle Bin</string>
+
+    <!-- File Browser -->
+    <string name="browse_title">Browse Files</string>
+    <string name="browse_search_hint">Search files and folders…</string>
+    <string name="browse_categories_title">Categories</string>
+    <string name="browse_storage_devices_title">Storage Locations</string>
+    <string name="browse_internal_storage">Internal Storage</string>
+    <string name="browse_downloads">Downloads</string>
+    <string name="browse_app_storage">App Private Storage</string>
+    <string name="browse_cat_images">Images</string>
+    <string name="browse_cat_videos">Videos</string>
+    <string name="browse_cat_audio">Audio</string>
+    <string name="browse_cat_documents">Documents</string>
+    <string name="browse_cat_apks">APKs</string>
+    <string name="browse_cat_downloads">Downloads</string>
+    <string name="browse_category_meta">%1$d items • %2$s</string>
+    <string name="browse_folder_items_count">%1$d items</string>
+    <string name="browse_empty_folder_title">No files found</string>
+    <string name="browse_empty_folder_body">This folder has no visible items matching your current filter.</string>
+    <string name="browse_inaccessible_title">Directory Not Accessible</string>
+    <string name="browse_inaccessible_body">Android restricts direct access to this folder (%1$s). Grant All Files Access in Settings or authorize a folder using Storage Access Framework.</string>
+    <string name="browse_not_found_body">This location no longer exists or was moved (%1$s).</string>
+    <string name="browse_permission_banner_title">Limited Storage Access</string>
+    <string name="browse_permission_banner_body">Grant Media access, authorize a SAF folder, or enable All Files Access to view all files on your device.</string>
+    <string name="browse_selected_count">%1$d selected</string>
+    <string name="browse_no_app_to_open">No installed app can open %1$s</string>
+    <string name="browse_up_level">Up</string>
+
+    <!-- Sort options -->
+    <string name="sort_name_asc">Name (A–Z)</string>
+    <string name="sort_name_desc">Name (Z–A)</string>
+    <string name="sort_size_desc">Size (Largest first)</string>
+    <string name="sort_size_asc">Size (Smallest first)</string>
+    <string name="sort_date_desc">Date (Newest first)</string>
+    <string name="sort_date_asc">Date (Oldest first)</string>
+    <string name="sort_type_asc">Type (A–Z)</string>
+    <string name="sort_type_desc">Type (Z–A)</string>
+
+    <!-- File actions & properties -->
+    <string name="action_open">Open</string>
+    <string name="action_share">Share</string>
+    <string name="action_rename">Rename</string>
+    <string name="action_copy">Copy</string>
+    <string name="action_cut">Cut</string>
+    <string name="action_move">Move</string>
+    <string name="action_paste">Paste here</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_create_folder">New folder</string>
+    <string name="action_more">More</string>
+    <string name="action_add_favorite">Add to Favorites</string>
+    <string name="action_remove_favorite">Remove from Favorites</string>
+    <string name="action_properties">Properties</string>
+    <string name="action_select_all">Select all</string>
+    <string name="action_deselect_all">Deselect all</string>
+    <string name="action_clear">Clear</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_restore">Restore</string>
+    <string name="properties_title">File Properties</string>
+    <string name="prop_name">Name</string>
+    <string name="prop_type">Type</string>
+    <string name="prop_mime">MIME Type</string>
+    <string name="prop_size">Size</string>
+    <string name="prop_created">Created</string>
+    <string name="prop_modified">Modified</string>
+    <string name="prop_location">Location</string>
+    <string name="prop_permissions">Permissions</string>
+    <string name="prop_perm_rw">Read &amp; Write</string>
+    <string name="prop_perm_ro">Read-only</string>
+    <string name="prop_perm_restricted">Restricted</string>
+    <string name="prop_hidden">Hidden</string>
+    <string name="prop_yes">Yes</string>
+    <string name="prop_no">No</string>
+    <string name="prop_close">Close</string>
+
+    <!-- Phase 4 Dialogs & Operations -->
+    <string name="dialog_create_folder_title">Create Folder</string>
+    <string name="dialog_folder_name_hint">Folder name</string>
+    <string name="dialog_create_btn">Create</string>
+    <string name="dialog_rename_title">Rename</string>
+    <string name="dialog_rename_hint">New name</string>
+    <string name="dialog_rename_preserve_ext">Preserve extension if omitted</string>
+    <string name="dialog_rename_btn">Rename</string>
+    <string name="dialog_delete_title">Confirm Deletion</string>
+    <string name="dialog_delete_body_single">Delete \"%1$s\"?</string>
+    <string name="dialog_delete_body_multi">Delete %1$d selected items?</string>
+    <string name="dialog_delete_move_to_bin">Move to Recycle Bin (recoverable for 30 days)</string>
+    <string name="dialog_delete_permanent_warning">Permanent deletion cannot be undone.</string>
+    <string name="dialog_delete_confirm_btn">Delete</string>
+    <string name="dialog_delete_permanent_btn">Delete Permanently</string>
+    <string name="clipboard_copying_count">Copying %1$d item(s) — navigate to destination and paste</string>
+    <string name="clipboard_moving_count">Moving %1$d item(s) — navigate to destination and paste</string>
+    <string name="conflict_title">Item Already Exists</string>
+    <string name="conflict_body">\"%1$s\" already exists at this destination.</string>
+    <string name="conflict_apply_all">Apply to all remaining conflicts</string>
+    <string name="conflict_overwrite">Overwrite</string>
+    <string name="conflict_skip">Skip</string>
+    <string name="conflict_rename">Keep Both</string>
+    <string name="progress_copying">Copying files…</string>
+    <string name="progress_moving">Moving files…</string>
+    <string name="progress_deleting">Deleting files…</string>
+    <string name="progress_items_count">%1$d of %2$d items</string>
+
+    <!-- Recycle Bin -->
+    <string name="recycle_bin_empty_title">Recycle Bin is Empty</string>
+    <string name="recycle_bin_empty_body">Files and folders moved to the Recycle Bin stay here for 30 days so you can restore them anytime.</string>
+    <string name="recycle_bin_empty_action">Empty Bin</string>
+    <string name="recycle_bin_empty_confirm_title">Empty Recycle Bin?</string>
+    <string name="recycle_bin_empty_confirm_body">Permanently delete all %1$d items from Recycle Bin? This cannot be undone.</string>
+    <string name="recycle_bin_original_path">Original: %1$s</string>
+
+    <!-- Phase status cards -->
+    <string name="browse_phase_title">Storage Access &amp; Permissions</string>
+    <string name="browse_phase_body">Manage MediaStore permissions, Storage Access Framework directory grants, and All Files Access.</string>
+    <string name="clean_phase_title">Storage Analyzer &amp; Cleanup</string>
+    <string name="clean_phase_body">SHA-256 duplicate finder, large file scanner, empty folder detector, and safe recycle bin will be enabled in Phases 9 &amp; 12.</string>
+    <string name="tools_phase_title">Security &amp; Network Tools</string>
+    <string name="tools_phase_body">Access offline AES-256-GCM encryption, SMB/FTP/SFTP network connections, favorites, and app preferences.</string>
+
+    <!-- Storage permissions & SAF UI -->
+    <string name="perm_all_files_title">All Files Access</string>
+    <string name="perm_all_files_granted">Enabled — full local filesystem management permitted</string>
+    <string name="perm_all_files_denied">Not granted — use SAF folder picker or enable in Android Settings for full filesystem access</string>
+    <string name="perm_media_title">MediaStore Access</string>
+    <string name="perm_media_full">Full visual media access (%1$d images, %2$d videos, %3$d audio)</string>
+    <string name="perm_media_partial">Partial visual media selected (%1$d images, %2$d videos)</string>
+    <string name="perm_media_denied">Media permissions not granted yet</string>
+    <string name="perm_grant_media_btn">Grant Media Access</string>
+    <string name="perm_manage_all_files_btn">All Files Settings</string>
+    <string name="perm_add_saf_folder_btn">Authorize Folder (SAF)</string>
+    <string name="perm_open_app_settings_btn">App Settings</string>
+    <string name="perm_saf_folders_title">Authorized SAF Folders (%1$d)</string>
+    <string name="perm_saf_folders_empty">No folders authorized via Storage Access Framework yet.</string>
+    <string name="perm_saf_writable">Read &amp; Write</string>
+    <string name="perm_saf_readonly">Read-only</string>
+    <string name="perm_saf_revoke">Revoke</string>
+    <string name="perm_denied_rationale_title">Permission Needed</string>
+    <string name="perm_denied_rationale_body">MyFile Explorer needs media permissions or an authorized SAF folder to index and manage your files offline. You can also authorize individual folders without broad permissions.</string>
+    <string name="perm_dismiss">Dismiss</string>
+    <string name="perm_db_persisted_badge">Persisted locally in Room SQLite</string>
+
+    <!-- Favorites & Recent -->
+    <string name="favorites_empty_title">No Favorites Yet</string>
+    <string name="favorites_empty_body">Long-press or tap the menu on any file or folder in Browse to star it for quick access.</string>
+    <string name="recent_empty_title">No Recent Files Yet</string>
+    <string name="recent_empty_body">Files you open in the browser will appear here for quick access.</string>
+    <string name="recent_clear_all">Clear history</string>
+
+    <!-- Secondary screen placeholders -->
+    <string name="network_phase_body">Encrypted SMB2/SMB3, SFTP, FTPS, and FTP connection profiles will be configured here in Phase 10.</string>
+    <string name="encryption_phase_body">AES-256-GCM file encryption with Android Keystore and PBKDF2 password derivation will be enabled here in Phase 11.</string>
+
+    <!-- Settings -->
+    <string name="settings_appearance_title">Appearance</string>
+    <string name="settings_theme_label">Theme mode</string>
+    <string name="theme_system">System</string>
+    <string name="theme_light">Light</string>
+    <string name="theme_dark">Dark</string>
+    <string name="settings_browser_title">File Browser &amp; Safety</string>
+    <string name="settings_show_hidden_title">Show hidden files</string>
+    <string name="settings_show_hidden_subtitle">Include dotfiles and hidden directories when browsing</string>
+    <string name="settings_confirm_delete_title">Confirm before deleting</string>
+    <string name="settings_confirm_delete_subtitle">Require explicit confirmation before deleting files</string>
+    <string name="settings_recycle_bin_title">Use Recycle Bin by default</string>
+    <string name="settings_recycle_bin_subtitle">Move deleted items to Recycle Bin instead of permanent deletion</string>
+    <string name="settings_privacy_title">Privacy Guarantee</string>
+    <string name="settings_privacy_body">Offline-first personal build. Zero analytics, zero ads, and no background cloud uploads.</string>
+
+    <!-- Content descriptions -->
+    <string name="cd_back">Navigate back</string>
+    <string name="cd_open_settings">Open settings</string>
+    <string name="cd_storage_icon">Storage volume icon</string>
+    <string name="cd_sort">Sort files</string>
+    <string name="cd_toggle_view">Toggle list or grid view</string>
+    <string name="cd_more_options">More options</string>
+    <string name="cd_permissions">Storage permissions</string>
+    <string name="cd_clear_search">Clear search</string>
+    <string name="cd_recycle_bin">Open Recycle Bin</string>
+
+    <!-- Phase 5: Media, Documents & APK Browser -->
+    <string name="media_search_hint">Filter items…</string>
+    <string name="media_load_more">Load more items</string>
+    <string name="media_empty_title">No %1$s found</string>
+    <string name="media_empty_body">No accessible items matched your filter on device storage.</string>
+    <string name="media_permission_title">Storage Permission Needed</string>
+    <string name="media_permission_body">Grant media or storage access to view files in %1$s.</string>
+    <string name="media_grant_permission">Grant Access</string>
+    <string name="viewer_zoom_in">Zoom in</string>
+    <string name="viewer_zoom_out">Zoom out</string>
+    <string name="viewer_zoom_reset">Reset zoom</string>
+    <string name="viewer_close">Close viewer</string>
+    <string name="audio_unknown_artist">Unknown artist</string>
+    <string name="audio_unknown_album">Unknown album</string>
+    <string name="audio_play">Play</string>
+    <string name="audio_pause">Pause</string>
+    <string name="audio_stop">Stop</string>
+    <string name="audio_open_external">Open in external player</string>
+    <string name="doc_filter_all">All</string>
+    <string name="doc_filter_pdf">PDF</string>
+    <string name="doc_filter_word">Word</string>
+    <string name="doc_filter_spreadsheet">Excel/CSV</string>
+    <string name="doc_filter_presentation">Slides</string>
+    <string name="doc_filter_text">Text/RTF</string>
+    <string name="doc_no_viewer_body">No default viewer found for \"%1$s\". Try choosing an application with Open With.</string>
+    <string name="action_open_with">Open With</string>
+    <string name="apk_install">Install</string>
+    <string name="apk_unknown_pkg">Package info unavailable</string>
+    <string name="apk_status_not_installed">Not installed</string>
+    <string name="apk_status_installed">Installed</string>
+    <string name="apk_status_update">Update available</string>
+    <string name="apk_status_older">Older version</string>
+    <string name="apk_status_unknown">Status unknown</string>
+    <string name="apk_warning_title">Security Warning: Unknown Sources</string>
+    <string name="apk_warning_body">Installing APK files (%1$s) outside an official app store can expose your device and personal data to security risks. Only install packages you trust. Android will open its system installer for final confirmation.</string>
+    <string name="apk_warning_continue">Continue to Installer</string>
+    <string name="apk_unknown_sources_needed">Allow MyFile Explorer to request package installs in Android Settings first.</string>
+    <string name="apk_open_unknown_sources">Open Settings</string>
+</resources>

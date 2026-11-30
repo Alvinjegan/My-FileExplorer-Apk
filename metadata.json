@@ -1,0 +1,6 @@
+{
+  "name": "MyFile Explorer",
+  "description": "A private, offline-first native Android file manager with storage analysis, archive management, local encryption, and network storage.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
